@@ -47,6 +47,7 @@ and contribute to the success of your projects.
 
 #### DESIGN & DEVELOPMENT
 - ⇒ [HasinHayder](https://hasinvai.onrender.com/) (Practice project) ([RTL ↗](https://golu-of3c.onrender.com/rtl/index_2.html))
+- ⇒ [Ensō](https://enso.tanimmahbub.com/) (Practice project)
 - ⇒ [eBiz](https://ebz.onrender.com/) (client) ([other pages ↗](https://ebz.onrender.com/loggedin))
 - ⇒ [Black Port](https://blackport.pages.dev/preview) (Themeforest product)
 - ⇒ [Bracket](https://tfitemthird.pages.dev/preview) (Themeforest product)
