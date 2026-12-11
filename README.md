@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Tanim Mahbub
+# Hi there 👋, I'm [Tanim Mahbub](https://tanimmahbub.com/)
 #### I am a web designer & developer
 
 My name is Tanim Mahbub, it's Mahbubur Rahman Tanim on my birth certificate, and I made it short for a better user experience 😎
